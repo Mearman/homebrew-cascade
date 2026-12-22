@@ -4,26 +4,26 @@
 class Cascade < Formula
   desc "Cross-platform cloud storage filesystem client"
   homepage "https://github.com/ExaDev/cascade"
-  version "0.1.176"
+  version "0.1.177"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ExaDev/cascade/releases/download/cascade-v0.1.176/cascade-aarch64-macos.tar.gz"
-      sha256 "35caf313fa6ad27b6265397eb53eb8222babd7cdd66ca6d8dc8201492a363a84"
+      url "https://github.com/ExaDev/cascade/releases/download/cascade-v0.1.177/cascade-aarch64-macos.tar.gz"
+      sha256 "c602bf1ea46774946c05be9356a8b2ce95756eacd1d3b72693dac021b8337752"
     else
-      url "https://github.com/ExaDev/cascade/releases/download/cascade-v0.1.176/cascade-x86_64-macos.tar.gz"
-      sha256 "1939965f4131cc6b7e9af5b224e4f37fe11c88510b843f98acd743d4900f632e"
+      url "https://github.com/ExaDev/cascade/releases/download/cascade-v0.1.177/cascade-x86_64-macos.tar.gz"
+      sha256 "d48af8ddd1705a265af7e50b922357b84a5ac60c638be40952e759eb7232d8cb"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/ExaDev/cascade/releases/download/cascade-v0.1.176/cascade-aarch64-linux.tar.gz"
-      sha256 "5e30f1da2069da7acbb9977a359f2820cec8ecf0f6ea690eecdb17b6e91b1758"
+      url "https://github.com/ExaDev/cascade/releases/download/cascade-v0.1.177/cascade-aarch64-linux.tar.gz"
+      sha256 "6c09f67fa7b8932d564608bfde40beefb3353b12833c6f6b96892d29d64f687e"
     else
-      url "https://github.com/ExaDev/cascade/releases/download/cascade-v0.1.176/cascade-x86_64-linux.tar.gz"
-      sha256 "1e797f093a7d7bb07cb4c50180b957493b6ee5a37dfcdc3860d8bc42b3f50554"
+      url "https://github.com/ExaDev/cascade/releases/download/cascade-v0.1.177/cascade-x86_64-linux.tar.gz"
+      sha256 "ab490db1815eceac7ef69d291cff706faadef4da012fd0c5c5cd3158eb82b0a1"
     end
   end
 
