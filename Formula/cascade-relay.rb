@@ -4,26 +4,26 @@
 class CascadeRelay < Formula
   desc "Opaque byte-pipe relay server for Cascade peers behind NATs"
   homepage "https://github.com/ExaDev/cascade"
-  version "0.2.15"
+  version "0.2.16"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ExaDev/cascade/releases/download/cascade-v0.2.15/cascade-relay-aarch64-macos.tar.gz"
-      sha256 "f015619e6794b3d7819398799418307c2e40d5c745a81016ddebe929ab2d5d63"
+      url "https://github.com/ExaDev/cascade/releases/download/cascade-v0.2.16/cascade-relay-aarch64-macos.tar.gz"
+      sha256 "646bfa41c698ec92206c30ed08b1bf339e2d6d0534fd828a2301f6c418bfeddf"
     else
-      url "https://github.com/ExaDev/cascade/releases/download/cascade-v0.2.15/cascade-relay-x86_64-macos.tar.gz"
-      sha256 "7123a393a3b0f932444e4dc4afecd1bf83ad985ffef15cd543266940389ab189"
+      url "https://github.com/ExaDev/cascade/releases/download/cascade-v0.2.16/cascade-relay-x86_64-macos.tar.gz"
+      sha256 "499d8d324553991061a6adb1b38e1bf3adec5ce0ac0cb6449a20ee7253316f37"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/ExaDev/cascade/releases/download/cascade-v0.2.15/cascade-relay-aarch64-linux.tar.gz"
-      sha256 "75e38b8672a1857028b36fab4c0bfba3c44ebf1a892f65e2aa8eba7e75a70aab"
+      url "https://github.com/ExaDev/cascade/releases/download/cascade-v0.2.16/cascade-relay-aarch64-linux.tar.gz"
+      sha256 "e1215185e1b4bd018081102fb9268bad5ca3da6ebd09ad728f194b2d9bf10668"
     else
-      url "https://github.com/ExaDev/cascade/releases/download/cascade-v0.2.15/cascade-relay-x86_64-linux.tar.gz"
-      sha256 "62ccb8b60151089ca909eaa9fc286e592db4aa6e6b7ccf320676a5b35fe8b4e8"
+      url "https://github.com/ExaDev/cascade/releases/download/cascade-v0.2.16/cascade-relay-x86_64-linux.tar.gz"
+      sha256 "38bf7305996713a580708fd7c3ed992d6619a15919cbcdcef733bce41a49736b"
     end
   end
 
